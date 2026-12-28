@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fabricators Guild</title>
+<meta name="description" content="A casual, veteran-friendly Star Citizen crafting and hauling org. No mandatory ops, no interviews, no lectures.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://shoelesstim.github.io/fabguild/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Fabricators Guild">
+<meta property="og:description" content="We build what we fly with, and we haul what we build. A laid-back Star Citizen org.">
+<meta property="og:url" content="https://shoelesstim.github.io/fabguild/">
+<meta property="og:image" content="https://shoelesstim.github.io/fabguild/fabguild-banner-1920x480.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#12302f;--deep:#0b1f1e;--ink:#f1ece2;--dim:#b9c4bd;--cu:#e08a52;--cu2:#b8612f;--line:#24504c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cu)}
+h1,h2,h3{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(40px,6vw,72px)}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:28px;color:var(--cu)}
+p{margin:0 0 1em;max-width:62ch}
+.w{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(40px,6vw,88px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,31,30,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 20px "Barlow Condensed",sans-serif;margin-right:auto}
+nav .brand svg{width:36px;height:36px}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--dim);text-decoration:none;font:600 17px "Barlow Condensed",sans-serif;padding:10px 0;white-space:nowrap}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 19px "Barlow Condensed",sans-serif;text-decoration:none;background:var(--cu);color:#1a0f08;border:2px solid var(--cu)}
+.btn:hover{background:#f0a36f;border-color:#f0a36f}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--dim)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffd9a8;outline-offset:3px}
+.hero{background:var(--deep);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center;padding-block:clamp(32px,5vw,72px)}
+.hero p.lead{font-size:20px;color:var(--dim)}
+.hero .sid{font:600 18px "Barlow Condensed",sans-serif;color:var(--cu);margin-bottom:12px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.scene{width:100%;height:auto;display:block;border-radius:10px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.scene{order:-1}}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px;color:var(--dim);font:600 17px "Barlow Condensed",sans-serif}
+.facts b{color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:28px}
+.three div{border-top:3px solid var(--cu);padding-top:16px}
+.copper{background:var(--cu);color:#1a0f08}
+.copper h2{color:#1a0f08}
+.copper .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:760px){.copper .w{grid-template-columns:minmax(0,1fr)}}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kit span{background:rgba(26,15,8,.1);border-radius:6px;padding:14px 16px;font:600 19px "Barlow Condensed",sans-serif}
+ol.charter{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 40px;counter-reset:c}
+ol.charter li{counter-increment:c;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+ol.charter li::before{content:counter(c);grid-row:span 2;font:800 36px/1 "Big Shoulders Stencil Display",sans-serif;color:var(--cu)}
+ol.charter b{font:600 20px "Barlow Condensed",sans-serif}
+ol.charter span{color:var(--dim)}
+.deep{background:var(--deep)}
+.ranks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px}
+@media(max-width:760px){.ranks{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 0}}
+.ranks div{padding:16px 18px;border-left:1px solid var(--line)}
+.ranks .bar{height:8px;background:var(--cu);border-radius:4px;margin-bottom:14px}
+.ranks b{font:600 22px "Barlow Condensed",sans-serif;display:block}
+.ranks span{color:var(--dim)}
+.join .w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center}
+.join svg{width:min(220px,40vw);height:auto}
+@media(max-width:700px){.join .w{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:28px}
+.flicker{animation:fl 2.4s ease-in-out infinite}
+@keyframes fl{50%{opacity:.55}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+  <a class="brand" href="#top"><svg viewBox="0 0 200 200" aria-hidden="true">  <defs>    <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a36f"/><stop offset="1" stop-color="#b8612f"/></linearGradient>    <linearGradient id="pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a47"/><stop offset="1" stop-color="#0f2726"/></linearGradient>  </defs>  <polygon points="100,6 181,53 181,147 100,194 19,147 19,53" fill="url(#cu)"/>  <polygon points="100,18 171,59 171,141 100,182 29,141 29,59" fill="url(#pt)"/>  <g fill="url(#cu)">    <circle cx="100" cy="100" r="56"/>  </g>  <g fill="url(#cu)">    <rect x="94" y="34" width="12" height="16" rx="2"/>    <rect x="94" y="150" width="12" height="16" rx="2"/>    <rect x="34" y="94" width="16" height="12" rx="2"/>    <rect x="150" y="94" width="16" height="12" rx="2"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(45 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(135 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(225 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(315 100 100)"/>  </g>  <circle cx="100" cy="100" r="46" fill="#12302f"/>  <!-- crate -->  <polygon points="100,70 128,85 100,100 72,85" fill="#f1ece2"/>  <polygon points="72,85 100,100 100,132 72,117" fill="#cfc8b8"/>  <polygon points="128,85 100,100 100,132 128,117" fill="#a9a293"/>  <path d="M86,77.5 L114,92.5 M72,101 L100,116 M100,116 L128,101" stroke="#12302f" stroke-width="3" fill="none"/>  <!-- spark -->  <path d="M138,58 l4,10 10,4 -10,4 -4,10 -4,-10 -10,-4 10,-4z" fill="#ffd9a8"/></svg>The Fabricators Guild</a>
+  <div class="links"><a href="#what">What we do</a><a href="#kit">Starter kit</a><a href="#charter">Charter</a><a href="#ranks">Ranks</a><a href="#join">Join</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div>
+    <div class="sid">FABGUILD · Star Citizen · Stanton</div>
+    <h1>We build what we fly with, and we haul what we build.</h1>
+    <p class="lead">A laid-back crew of vets and grown-ups who craft gear and move freight. No mandatory ops, no interviews, no lectures. Real life comes first.</p>
+    <div class="cta">
+      <a class="btn" href="https://discord.gg/gTWQXh9Q6K">Join the Discord</a>
+      <a class="btn ghost" href="https://robertsspaceindustries.com/orgs/FABGUILD">RSI org page</a>
+    </div>
+    <div class="facts"><span><b>Non-exclusive.</b> Keep your other orgs.</span><span><b>Free</b> starter kit</span><span><b>1</b> optional Shop Night a week</span></div>
+  </div>
+  <svg class="scene" viewBox="0 0 640 440" role="img" aria-label="A cargo hauler with its bay open over a planet, a fabricator glowing inside, crates stacked on the deck">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#081716"/><stop offset="1" stop-color="#16403d"/></linearGradient>
+      <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e08a52"/><stop offset="1" stop-color="#6b2f14"/></linearGradient>
+      <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9cfca"/><stop offset="1" stop-color="#7d8781"/></linearGradient>
+      <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd9a8"/><stop offset=".5" stop-color="#e08a52" stop-opacity=".6"/><stop offset="1" stop-color="#e08a52" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="640" height="440" fill="url(#sky)"/>
+    <g fill="#f1ece2" opacity=".7"><circle cx="40" cy="40" r="1.4"/><circle cx="120" cy="90" r="1"/><circle cx="210" cy="30" r="1.6"/><circle cx="330" cy="70" r="1"/><circle cx="420" cy="24" r="1.3"/><circle cx="520" cy="60" r="1"/><circle cx="600" cy="110" r="1.5"/><circle cx="70" cy="160" r="1"/><circle cx="560" cy="180" r="1"/><circle cx="280" cy="130" r="1.2"/></g>
+    <circle cx="520" cy="560" r="330" fill="url(#pl)"/>
+    <path d="M190,560 A330,330 0 0 1 760,420" fill="none" stroke="#ffd9a8" stroke-width="3" opacity=".5"/>
+    <circle cx="140" cy="110" r="26" fill="#2c5f5a"/><circle cx="148" cy="104" r="26" fill="#12302f"/>
+    <!-- ship -->
+    <g transform="translate(60 150)">
+      <ellipse cx="260" cy="210" rx="230" ry="16" fill="#000" opacity=".25"/>
+      <path d="M20,120 L70,60 L420,60 L500,95 L500,150 L420,180 L70,180 Z" fill="url(#hull)"/>
+      <path d="M70,60 L420,60 L500,95 L70,95 Z" fill="#e4e8e4"/>
+      <path d="M420,60 L500,95 L500,150 L420,180 Z" fill="#9aa39d"/>
+      <path d="M455,80 L495,98 L495,118 L455,110 Z" fill="#12302f"/>
+      <path d="M460,85 L488,98 L488,110 L460,105 Z" fill="#2c5f5a"/>
+      <rect x="0" y="105" width="30" height="40" rx="6" fill="#5e6762"/>
+      <ellipse cx="0" cy="125" rx="10" ry="18" fill="#ffd9a8" class="flicker"/>
+      <!-- open bay -->
+      <rect x="120" y="100" width="270" height="78" fill="#0b1f1e"/>
+      <circle cx="200" cy="140" r="70" fill="url(#glow)" class="flicker"/>
+      <rect x="170" y="112" width="60" height="62" rx="4" fill="#3a3f3c"/>
+      <rect x="178" y="120" width="44" height="26" rx="3" fill="#ffd9a8"/>
+      <rect x="182" y="152" width="36" height="6" fill="#e08a52"/>
+      <g fill="#e08a52"><rect x="260" y="140" width="34" height="34"/><rect x="298" y="140" width="34" height="34" fill="#b8612f"/><rect x="336" y="140" width="34" height="34"/><rect x="279" y="104" width="34" height="34" fill="#b8612f"/><rect x="317" y="104" width="34" height="34"/></g>
+      <g stroke="#1a0f08" stroke-width="2" fill="none"><path d="M260,157 h110 M279,121 h72"/></g>
+      <path d="M120,178 L90,222 L420,222 L390,178 Z" fill="#5e6762"/>
+      <path d="M120,178 L390,178" stroke="#e08a52" stroke-width="3"/>
+      <rect x="80" y="74" width="120" height="8" rx="2" fill="#e08a52"/>
+    </g>
+    <g fill="#f1ece2" font-family="Barlow Condensed, sans-serif" font-size="15" font-weight="600">
+      <text x="236" y="350">fabricator</text>
+      <path d="M260,336 L262,322" stroke="#f1ece2" stroke-width="1.5"/>
+      <text x="400" y="350">member orders</text>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band" id="what"><div class="w">
+  <h2>Three things, done at your own pace</h2>
+  <p>We started the Guild because we got tired of orgs that run like a second job. This one doesn't.</p>
+  <div class="three">
+    <div><h3>Craft</h3><p>Learn blueprints, share materials, and fabricate gear for each other on Guild machines. Our shop runs about a dozen RediMakes and a Zeus CL with a fabricator in the bay.</p></div>
+    <div><h3>Haul</h3><p>Move freight across Stanton, solo or in small convoys. We pick safe, steady routes over risky ones, and we agree on the split before we undock.</p></div>
+    <div><h3>Help</h3><p>If you know something, teach it once and kindly. If you don't, ask. Nobody here gets lectured for being new.</p></div>
+  </div>
+</div></section>
+
+<section class="band copper" id="kit"><div class="w">
+  <div>
+    <h2>Every new member gets a starter kit</h2>
+    <p>Made on Guild fabricators, sized to how you play. Tell us what you fly in #shop-floor and we'll build it. Nobody else is doing this yet, so we figured we would.</p>
+  </div>
+  <div><div class="kit"><span>Armor</span><span>Sidearm</span><span>Tools</span><span>Ship parts</span></div><p style="margin-top:10px;font-size:15px">Examples. Ask for what you need.</p></div>
+</div></section>
+
+<section class="band" id="charter"><div class="w">
+  <h2>The charter fits on one screen</h2>
+  <ol class="charter">
+    <li><b>Real life comes first.</b><span>No mandatory ops, no attendance tracking, no minimum hours.</span></li>
+    <li><b>Be decent.</b><span>Help newer pilots without talking down to them.</span></li>
+    <li><b>Share the shop.</b><span>Use the shared materials pool, and put some back when you can.</span></li>
+    <li><b>Fair cargo.</b><span>On a group haul, agree on the split before you undock, and keep your word.</span></li>
+    <li><b>No piracy against members or allies.</b><span>What you do elsewhere is yours, as long as it doesn't bring trouble back.</span></li>
+    <li><b>Other orgs are fine.</b><span>Membership is non-exclusive.</span></li>
+    <li><b>Small problems stay small.</b><span>Message a Guildmaster directly. We'll sort it out like adults.</span></li>
+  </ol>
+</div></section>
+
+<section class="band deep" id="ranks"><div class="w">
+  <h2>Ranks are for show</h2>
+  <p>They don't come with authority. They say what you've done.</p>
+  <div class="ranks">
+    <div><div class="bar" style="width:25%"></div><b>Apprentice</b><span>New, learning the ropes</span></div>
+    <div><div class="bar" style="width:50%"></div><b>Fabricator</b><span>Has crafted gear or run a haul with us</span></div>
+    <div><div class="bar" style="width:75%"></div><b>Master Fabricator</b><span>Knows the blueprints, teaches others</span></div>
+    <div><div class="bar" style="width:100%"></div><b>Guildmaster</b><span>Founders who keep the lights on</span></div>
+  </div>
+  <p style="margin-top:32px"><b>Shop Night.</b> Once a week, whoever's online crafts gear and runs a cargo loop together. Come if you can, skip if you can't.</p>
+</div></section>
+
+<section class="band join" id="join"><div class="w">
+  <svg viewBox="0 0 200 200" aria-hidden="true">  <defs>    <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a36f"/><stop offset="1" stop-color="#b8612f"/></linearGradient>    <linearGradient id="pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a47"/><stop offset="1" stop-color="#0f2726"/></linearGradient>  </defs>  <polygon points="100,6 181,53 181,147 100,194 19,147 19,53" fill="url(#cu)"/>  <polygon points="100,18 171,59 171,141 100,182 29,141 29,59" fill="url(#pt)"/>  <g fill="url(#cu)">    <circle cx="100" cy="100" r="56"/>  </g>  <g fill="url(#cu)">    <rect x="94" y="34" width="12" height="16" rx="2"/>    <rect x="94" y="150" width="12" height="16" rx="2"/>    <rect x="34" y="94" width="16" height="12" rx="2"/>    <rect x="150" y="94" width="16" height="12" rx="2"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(45 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(135 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(225 100 100)"/>    <rect x="94" y="34" width="12" height="16" rx="2" transform="rotate(315 100 100)"/>  </g>  <circle cx="100" cy="100" r="46" fill="#12302f"/>  <!-- crate -->  <polygon points="100,70 128,85 100,100 72,85" fill="#f1ece2"/>  <polygon points="72,85 100,100 100,132 72,117" fill="#cfc8b8"/>  <polygon points="128,85 100,100 100,132 128,117" fill="#a9a293"/>  <path d="M86,77.5 L114,92.5 M72,101 L100,116 M100,116 L128,101" stroke="#12302f" stroke-width="3" fill="none"/>  <!-- spark -->  <path d="M138,58 l4,10 10,4 -10,4 -4,10 -4,-10 -10,-4 10,-4z" fill="#ffd9a8"/></svg>
+  <div>
+    <h2>Pull up a stool</h2>
+    <p>We're small and we say so. Everybody on the roster actually plays. Join the Discord, say hi in #general, and tell us what you fly. Then apply on RSI whenever you like.</p>
+    <div class="cta">
+      <a class="btn" href="https://discord.gg/gTWQXh9Q6K">Join the Discord</a>
+      <a class="btn ghost" href="https://robertsspaceindustries.com/orgs/FABGUILD">FABGUILD on RSI</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <span>The Fabricators Guild [FABGUILD] · founded December 2956</span>
+  <span>A fan-made player org. Star Citizen is a trademark of Cloud Imperium Games.</span>
+</div></footer>
+</body>
+</html>
